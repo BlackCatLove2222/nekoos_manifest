@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  nekoOS 2.0 local manifest (for LineageOS 23.0 trees)
+
+  Place this file in .repo/local_manifests/nekoos.xml of a LineageOS 23.0
+  checkout, then run `repo sync`.
+  See README.md in this repository for the full build procedure.
+-->
+<manifest>
+  <remote name="nekoos" fetch="https://github.com/BlackCatLove2222" />
+
+  <!-- Upstream projects replaced by nekoOS forks -->
+  <remove-project name="LineageOS/android_device_google_taimen" />
+  <remove-project name="LineageOS/android_device_google_wahoo" />
+  <remove-project name="LineageOS/android_packages_apps_Updater" />
+  <remove-project name="LineageOS/android_packages_apps_DeskClock" />
+  <remove-project name="LineageOS/android_packages_apps_Glimpse" />
+  <remove-project name="LineageOS/android_packages_overlays_Lineage" />
+  <remove-project name="LineageOS/android_kernel_google_wahoo" />
+
+  <project path="device/google/taimen" name="android_device_google_taimen" remote="nekoos" revision="main" />
+  <project path="device/google/wahoo" name="android_device_google_wahoo" remote="nekoos" revision="main" />
+  <project path="packages/apps/Updater" name="android_packages_apps_Updater" remote="nekoos" revision="main" />
+  <project path="packages/apps/DeskClock" name="android_packages_apps_DeskClock" remote="nekoos" revision="main" />
+  <project path="packages/apps/Glimpse" name="android_packages_apps_Glimpse" remote="nekoos" revision="main" />
+  <project path="packages/overlays/Lineage" name="android_packages_overlays_Lineage" remote="nekoos" revision="main" />
+  <project path="kernel/google/wahoo" name="android_kernel_google_wahoo" remote="nekoos" revision="nekoos-2.0" />
+
+  <!-- nekoOS-only projects -->
+  <project path="vendor/neko-apps" name="nekoos_vendor_neko-apps" remote="nekoos" revision="main" />
+  <project path="vendor/neko-gapps" name="nekoos_vendor_neko-gapps" remote="nekoos" revision="main" />
+
+  <!--
+    Deltas: checked out to a side directory; the listed files are copied
+    into the tree by copyfile at sync time. The delta repositories contain
+    the full path-preserved snapshots for reference.
+  -->
+  <project path="nekoos-deltas/frameworks-base" name="nekoos_frameworks_base_deltas" remote="nekoos" revision="main">
+    <copyfile src="frameworks/base/packages/SettingsProvider/res/values/defaults.xml" dest="frameworks/base/packages/SettingsProvider/res/values/defaults.xml" />
+    <copyfile src="frameworks/base/packages/SettingsProvider/src/com/android/providers/settings/DatabaseHelper.java" dest="frameworks/base/packages/SettingsProvider/src/com/android/providers/settings/DatabaseHelper.java" />
+    <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/Android.bp" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/Android.bp" />
+    <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/AndroidManifest.xml" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/AndroidManifest.xml" />
+    <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/config.xml" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/config.xml" />
+    <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/strings.xml" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/strings.xml" />
+  </project>
+  <project path="nekoos-deltas/vendor" name="nekoos_vendor_deltas" remote="nekoos" revision="main">
+    <copyfile src="vendor/lineage/config/version.mk" dest="vendor/lineage/config/version.mk" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/values/config.xml" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/values/config.xml" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-nodpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-nodpi/default_wallpaper.png" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-hdpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-hdpi/default_wallpaper.png" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-xhdpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-xhdpi/default_wallpaper.png" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-xxhdpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-xxhdpi/default_wallpaper.png" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-xxxhdpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-xxxhdpi/default_wallpaper.png" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-sw600dp-nodpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-sw600dp-nodpi/default_wallpaper.png" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-sw720dp-nodpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-sw720dp-nodpi/default_wallpaper.png" />
+    <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-television/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-television/default_wallpaper.png" />
+    <copyfile src="vendor/apn/JP.xml" dest="vendor/apn/JP.xml" />
+  </project>
+</manifest>
