@@ -42,9 +42,11 @@
     <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/AndroidManifest.xml" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/AndroidManifest.xml" />
     <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/config.xml" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/config.xml" />
     <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/strings.xml" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/strings.xml" />
+    <copyfile src="frameworks/base/services/permission/java/com/android/server/permission/access/appop/AppOpService.kt" dest="frameworks/base/services/permission/java/com/android/server/permission/access/appop/AppOpService.kt" />
   </project>
   <project path="nekoos-deltas/vendor" name="nekoos_vendor_deltas" remote="nekoos" revision="main">
     <copyfile src="vendor/lineage/config/version.mk" dest="vendor/lineage/config/version.mk" />
+    <copyfile src="vendor/lineage/config/common.mk" dest="vendor/lineage/config/common.mk" />
     <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/values/config.xml" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/values/config.xml" />
     <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-nodpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-nodpi/default_wallpaper.png" />
     <copyfile src="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-hdpi/default_wallpaper.png" dest="vendor/lineage/overlay/common/frameworks/base/core/res/res/drawable-hdpi/default_wallpaper.png" />

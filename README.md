@@ -17,8 +17,8 @@ nekoOS は LineageOS 23.0 (Android 16) をベースにしたカスタム ROM で
 | android_packages_apps_DeskClock | packages/apps/DeskClock | 時計 |
 | android_packages_apps_Glimpse | packages/apps/Glimpse | ギャラリー |
 | android_packages_overlays_Lineage | packages/overlays/Lineage | Meow アイコン形状・フォント定義など |
-| nekoos_frameworks_base_deltas | (copyfile で配置) | SettingsProvider シード、FontNekoBarlowOverlay |
-| nekoos_vendor_deltas | (copyfile で配置) | ブランディング、既定壁紙、JP APN |
+| nekoos_frameworks_base_deltas | (copyfile で配置) | SettingsProvider シード、FontNekoBarlowOverlay、AppOpService 修正 |
+| nekoos_vendor_deltas | (copyfile で配置) | ブランディング、既定壁紙、JP APN、vim 除外 |
 | nekoos_vendor_neko-apps | vendor/neko-apps | 同梱アプリの配線と APK |
 | nekoos_vendor_neko-gapps | vendor/neko-gapps | 最小 GMS の配線のみ（APK 実体は含まない） |
 
