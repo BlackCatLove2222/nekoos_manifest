@@ -7,7 +7,7 @@
   See README.md in this repository for the full build procedure.
 -->
 <manifest>
-  <remote name="nekoos" fetch="https://github.com/BlackCatLove2222" />
+  <remote name="nekoos" fetch="https://github.com/nekoos-rom" />
 
   <!-- Upstream projects replaced by nekoOS forks -->
   <remove-project name="LineageOS/android_device_google_taimen" />
