@@ -43,6 +43,10 @@
     <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/config.xml" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/config.xml" />
     <copyfile src="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/strings.xml" dest="frameworks/base/packages/overlays/FontNekoBarlowOverlay/res/values/strings.xml" />
     <copyfile src="frameworks/base/services/permission/java/com/android/server/permission/access/appop/AppOpService.kt" dest="frameworks/base/services/permission/java/com/android/server/permission/access/appop/AppOpService.kt" />
+    <copyfile src="frameworks/base/telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java" dest="frameworks/base/telephony/java/android/telephony/ims/stub/ImsConfigImplBase.java" />
+    <copyfile src="frameworks/base/telephony/java/android/telephony/ims/stub/ImsRegistrationImplBase.java" dest="frameworks/base/telephony/java/android/telephony/ims/stub/ImsRegistrationImplBase.java" />
+    <copyfile src="frameworks/base/telephony/java/android/telephony/ims/feature/MmTelFeature.java" dest="frameworks/base/telephony/java/android/telephony/ims/feature/MmTelFeature.java" />
+    <copyfile src="frameworks/base/telephony/java/android/telephony/ims/feature/RcsFeature.java" dest="frameworks/base/telephony/java/android/telephony/ims/feature/RcsFeature.java" />
   </project>
   <project path="nekoos-deltas/vendor" name="nekoos_vendor_deltas" remote="nekoos" revision="main">
     <copyfile src="vendor/lineage/config/version.mk" dest="vendor/lineage/config/version.mk" />
